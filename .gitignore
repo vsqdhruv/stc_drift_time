@@ -2,5 +2,7 @@
 *.root
 *.o
 *.out
+*_fitter
 explore
 a.out
+plots/
