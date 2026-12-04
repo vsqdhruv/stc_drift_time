@@ -3,6 +3,7 @@
 *.o
 *.out
 *_fitter
+*.pdf
 explore
 a.out
 plots/
