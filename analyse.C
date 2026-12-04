@@ -44,7 +44,7 @@ void analyse(const char* fn = "fits.txt", long long nRead = 1000000) {
     const double outside = hv->GetBinContent(0) + hv->GetBinContent(hv->GetNbinsX() + 1);
     if (outside > 0) std::printf("WARNING: %.0f v entries outside histogram range\n", outside);
 
-    // theta: two-pass Gaussian fit (full range, then mean +/- 2.5 sigma)
+    // theta: two-pass Gaussian fit (full range, then mean +/- 3 sigma)
     hth->Fit("gaus", "Q");
     TF1* g = hth->GetFunction("gaus");
     const double m = g->GetParameter(1), s = g->GetParameter(2);
